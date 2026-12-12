@@ -1,0 +1,1 @@
+{"name":"hgr-node-probe","version":"1.0.0","scripts":{"build":"node probe.js","start":"node server.js"},"engines":{"node":">=18"}}
